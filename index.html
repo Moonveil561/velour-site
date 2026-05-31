@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velour — Luxury Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+<div id="cursor"></div>
+<div id="cursor-trail"></div>
+ 
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">V<span>e</span>lour</a>
+  <ul class="nav-links">
+    <li><a href="#products">Коллекция</a></li>
+    <li><a href="#lookbook">Лукбук</a></li>
+    <li><a href="#about">О нас</a></li>
+    <li><a href="#contact">Контакты</a></li>
+  </ul>
+  <div class="nav-actions">
+    <div class="nav-icon-wrap">
+      <button class="nav-icon" aria-label="Поиск">&#9906;</button>
+    </div>
+    <div class="nav-icon-wrap">
+      <button class="nav-icon" aria-label="Избранное">&#9825;</button>
+    </div>
+    <div class="nav-icon-wrap">
+      <button class="nav-icon" aria-label="Корзина" id="cart-btn">&#128947;</button>
+      <span class="cart-count" id="cart-count">0</span>
+    </div>
+  </div>
+</nav>
+ 
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-lines"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Коллекция Осень — Зима 2025</p>
+    <h1 class="hero-title">Entre les <em>Ombres</em></h1>
+    <p class="hero-subtitle">Между светом и тьмой рождается стиль. Velour — это одежда для тех, кто живёт за пределами обыденного.</p>
+    <div class="hero-cta">
+      <a href="#products" class="btn-primary">Смотреть коллекцию</a>
+      <a href="#lookbook" class="btn-ghost">Лукбук</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Прокрутить</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+ 
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marquee">
+    <span class="marquee-item">Осень — Зима 2025<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Velour Exclusive<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Бесплатная доставка от 15 000 ₽<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Lux Edition<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Новые поступления<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Handcrafted in Europe<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Осень — Зима 2025<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Velour Exclusive<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Бесплатная доставка от 15 000 ₽<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Lux Edition<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Новые поступления<span class="marquee-dot">◆</span></span>
+    <span class="marquee-item">Handcrafted in Europe<span class="marquee-dot">◆</span></span>
+  </div>
+</div>
+ 
+<!-- FEATURED -->
+<section class="section featured" id="featured">
+  <div class="section-header reveal">
+    <p class="section-label">Избранное</p>
+    <h2 class="section-title">Главные <em>образы</em></h2>
+  </div>
+  <div class="featured-grid reveal">
+    <div class="featured-item" onclick="openModal('Velour Noir Coat', 'Верхняя одежда', '34 900 ₽', 'Роскошное пальто из шерсти и кашемира. Силуэт oversize, строгий воротник-стойка, скрытые магнитные пуговицы. Внутри — подкладка из вискозы с монограммой бренда.')">
+      <div class="featured-placeholder">
+        <div class="fpl-bg" style="background: linear-gradient(160deg, #1A0F2E 0%, #0D0A18 60%, #200E3A 100%);"></div>
+        <div class="fpl-overlay"></div>
+        <div class="fpl-deco" style="width:350px;height:350px;top:-80px;right:-60px;background:rgba(107,63,160,0.2);"></div>
+        <div class="fpl-deco" style="width:200px;height:200px;bottom:100px;left:-40px;background:rgba(74,30,122,0.25);"></div>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+          <svg viewBox="0 0 200 320" width="160" style="opacity:0.55" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M60 20 L140 20 L155 60 L160 300 L40 300 L45 60 Z" fill="#3D1F6B" stroke="#6B3FA0" stroke-width="1.5"/>
+            <path d="M60 20 L30 70 L45 80 L45 60" fill="#2A1450" stroke="#6B3FA0" stroke-width="1.5"/>
+            <path d="M140 20 L170 70 L155 80 L155 60" fill="#2A1450" stroke="#6B3FA0" stroke-width="1.5"/>
+            <line x1="100" y1="60" x2="100" y2="300" stroke="rgba(107,63,160,0.3)" stroke-width="1"/>
+            <path d="M80 20 Q100 30 120 20" stroke="#9B6FC8" stroke-width="1" fill="none"/>
+            <rect x="72" y="25" width="56" height="2" fill="rgba(155,111,200,0.4)" rx="1"/>
+          </svg>
+        </div>
+        <div class="featured-info">
+          <p class="featured-tag">Верхняя одежда</p>
+          <h3 class="featured-name">Velour Noir Coat</h3>
+          <p class="featured-price">34 900 ₽</p>
+        </div>
+      </div>
+    </div>
+    <div class="featured-item" onclick="openModal('Shadow Knit Dress', 'Платья', '18 500 ₽', 'Вязаное платье с эффектом тени. Свободный крой, рукава-фонарики, V-образный вырез. Выполнено из смеси вискозы и полиамида — мягкое, обволакивающее, элегантное.')">
+      <div class="featured-placeholder" style="min-height:300px;">
+        <div class="fpl-bg" style="background: linear-gradient(135deg, #150B25 0%, #2A1450 100%);"></div>
+        <div class="fpl-overlay"></div>
+        <div class="fpl-deco" style="width:240px;height:240px;top:-60px;left:50%;transform:translateX(-50%);background:rgba(155,111,200,0.15);"></div>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+          <svg viewBox="0 0 160 280" width="100" style="opacity:0.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M55 30 Q80 10 105 30 L130 80 L120 80 L115 270 L45 270 L40 80 L30 80 Z" fill="#4A1E7A" stroke="#9B6FC8" stroke-width="1.5"/>
+            <path d="M55 30 Q80 45 105 30" stroke="#C9A8E8" stroke-width="1.5" fill="none"/>
+            <line x1="60" y1="100" x2="100" y2="100" stroke="rgba(155,111,200,0.3)" stroke-width="1"/>
+            <line x1="55" y1="140" x2="105" y2="140" stroke="rgba(155,111,200,0.3)" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="featured-info">
+          <p class="featured-tag">Платья</p>
+          <h3 class="featured-name">Shadow Knit Dress</h3>
+          <p class="featured-price">18 500 ₽</p>
+        </div>
+      </div>
+    </div>
+    <div class="featured-item" onclick="openModal('Violet Haze Blazer', 'Пиджаки', '24 900 ₽', 'Строгий пиджак в фиолетовом оттенке. Прямой крой, двубортный, с шёлковой подкладкой. Создан для тех, кто хочет быть замеченным без лишних слов.')">
+      <div class="featured-placeholder" style="min-height:300px;">
+        <div class="fpl-bg" style="background: linear-gradient(160deg, #0E0A1C 0%, #3D1F6B 100%);"></div>
+        <div class="fpl-overlay"></div>
+        <div class="fpl-deco" style="width:300px;height:300px;bottom:-80px;right:-80px;background:rgba(107,63,160,0.2);"></div>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+          <svg viewBox="0 0 180 260" width="120" style="opacity:0.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 20 L90 50 L130 20 L155 70 L140 80 L135 250 L45 250 L40 80 L25 70 Z" fill="#3D1F6B" stroke="#6B3FA0" stroke-width="1.5"/>
+            <path d="M90 50 L90 250" stroke="rgba(107,63,160,0.4)" stroke-width="1"/>
+            <path d="M70 50 L80 100 L80 250" stroke="rgba(201,168,232,0.2)" stroke-width="1"/>
+            <path d="M110 50 L100 100 L100 250" stroke="rgba(201,168,232,0.2)" stroke-width="1"/>
+            <rect x="72" y="90" width="16" height="22" rx="2" fill="rgba(107,63,160,0.5)" stroke="#9B6FC8" stroke-width="1"/>
+            <rect x="92" y="90" width="16" height="22" rx="2" fill="rgba(107,63,160,0.5)" stroke="#9B6FC8" stroke-width="1"/>
+          </svg>
+        </div>
+        <div class="featured-info">
+          <p class="featured-tag">Пиджаки</p>
+          <h3 class="featured-name">Violet Haze Blazer</h3>
+          <p class="featured-price">24 900 ₽</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- PRODUCTS -->
+<section class="section products" id="products">
+  <div class="section-header reveal">
+    <p class="section-label">Коллекция</p>
+    <h2 class="section-title">Все <em>изделия</em></h2>
+  </div>
+  <div class="products-filter reveal">
+    <button class="filter-btn active" data-filter="all">Все</button>
+    <button class="filter-btn" data-filter="outerwear">Верхняя одежда</button>
+    <button class="filter-btn" data-filter="dresses">Платья</button>
+    <button class="filter-btn" data-filter="tops">Топы</button>
+    <button class="filter-btn" data-filter="pants">Брюки</button>
+    <button class="filter-btn" data-filter="accessories">Аксессуары</button>
+  </div>
+  <div class="products-grid reveal" id="products-grid"></div>
+</section>
+ 
+<!-- LOOKBOOK -->
+<section class="lookbook" id="lookbook">
+  <div class="lookbook-inner">
+    <div class="section-header reveal">
+      <p class="section-label">Лукбук</p>
+      <h2 class="section-title">Осень — <em>Зима</em></h2>
+    </div>
+  </div>
+  <div class="lookbook-scroll reveal"></div>
+</section>
+ 
+<!-- PHILOSOPHY -->
+<section class="section philosophy" id="about">
+  <div class="philosophy-grid reveal">
+    <div class="philosophy-visual">
+      <div class="phil-bg"></div>
+      <div class="phil-lines"></div>
+      <div class="phil-circle" style="width:400px;height:400px;top:-80px;left:-80px;background:radial-gradient(circle,rgba(107,63,160,0.25) 0%,transparent 70%);"></div>
+      <div class="phil-circle" style="width:300px;height:300px;bottom:-40px;right:-60px;background:radial-gradient(circle,rgba(74,30,122,0.3) 0%,transparent 70%);"></div>
+      <div class="phil-frame" style="inset:30px;"></div>
+      <div class="phil-frame" style="inset:44px;opacity:0.4;"></div>
+      <div class="phil-monogram">V</div>
+    </div>
+    <div class="philosophy-text">
+      <p class="section-label">Наша философия</p>
+      <blockquote>«Одежда — это молчаливый манифест. Мы создаём вещи для тех, кто говорит без слов.»</blockquote>
+      <p class="philosophy-body">Velour — это не просто бренд. Это язык тех, кто чувствует мир острее. Каждая линия кроя, каждый оттенок фиолетового — это осознанный выбор, за которым стоит команда дизайнеров, влюблённых в тёмную эстетику и совершенство форм.</p>
+      <div class="phil-stats">
+        <div>
+          <div class="phil-stat-num">2019</div>
+          <div class="phil-stat-label">Год основания</div>
+        </div>
+        <div>
+          <div class="phil-stat-num">40+</div>
+          <div class="phil-stat-label">Странах присутствия</div>
+        </div>
+        <div>
+          <div class="phil-stat-num">100%</div>
+          <div class="phil-stat-label">Ручная работа</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- NEWSLETTER -->
+<section class="newsletter" id="contact">
+  <div class="newsletter-bg"></div>
+  <div class="newsletter-content reveal">
+    <h2>Будь в <em>первых</em></h2>
+    <p>Получай приглашения на закрытые показы, доступ к лимитированным коллекциям и персональные предложения.</p>
+    <div class="newsletter-form">
+      <input class="newsletter-input" type="email" placeholder="Ваш e-mail" id="email-input" />
+      <button class="newsletter-submit" onclick="subscribeEmail()">Войти</button>
+    </div>
+  </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">V<span>e</span>lour</div>
+      <p>Тёмная элегантность. Острые формы. Осознанная роскошь. Мы создаём одежду вне времени.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">IG</a>
+        <a href="#" class="social-link">TG</a>
+        <a href="#" class="social-link">VK</a>
+        <a href="#" class="social-link">TT</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Коллекция</h4>
+      <ul>
+        <li><a href="#">Новинки</a></li>
+        <li><a href="#">Верхняя одежда</a></li>
+        <li><a href="#">Платья</a></li>
+        <li><a href="#">Пиджаки</a></li>
+        <li><a href="#">Аксессуары</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>О бренде</h4>
+      <ul>
+        <li><a href="#">История</a></li>
+        <li><a href="#">Манифест</a></li>
+        <li><a href="#">Производство</a></li>
+        <li><a href="#">Пресса</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Помощь</h4>
+      <ul>
+        <li><a href="#">Доставка</a></li>
+        <li><a href="#">Возврат</a></li>
+        <li><a href="#">Таблица размеров</a></li>
+        <li><a href="#">Уход за изделием</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 Velour. Все права защищены.</span>
+    <div class="footer-legal">
+      <a href="#">Политика конфиденциальности</a>
+      <a href="#">Условия использования</a>
+    </div>
+  </div>
+</footer>
+ 
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModalOutside(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <p class="modal-tag" id="modal-tag">Верхняя одежда</p>
+    <h2 class="modal-title" id="modal-title">Velour Noir Coat</h2>
+    <p class="modal-price" id="modal-price">34 900 ₽</p>
+    <p class="modal-desc" id="modal-desc">Описание товара.</p>
+    <p class="size-label">Размер</p>
+    <div class="modal-sizes">
+      <button class="size-btn" onclick="selectSize(this)">XS</button>
+      <button class="size-btn" onclick="selectSize(this)">S</button>
+      <button class="size-btn active" onclick="selectSize(this)">M</button>
+      <button class="size-btn" onclick="selectSize(this)">L</button>
+      <button class="size-btn" onclick="selectSize(this)">XL</button>
+    </div>
+    <button class="btn-primary" style="width:100%;text-align:center;display:block;padding:18px;" onclick="addToCart()">В корзину</button>
+  </div>
+</div>
+ 
+<!-- TOAST -->
+<div class="toast" id="toast">Добавлено в корзину ✓</div>
+ 
+<script>
+  const cursor = document.getElementById('cursor');
+  const trail = document.getElementById('cursor-trail');
+  let mx = 0, my = 0, tx = 0, ty = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cursor.style.left = mx + 'px'; cursor.style.top = my + 'px'; });
+  function animateTrail() {
+    tx += (mx - tx) * 0.12; ty += (my - ty) * 0.12;
+    trail.style.left = tx + 'px'; trail.style.top = ty + 'px';
+    requestAnimationFrame(animateTrail);
+  }
+  animateTrail();
+  document.querySelectorAll('a,button,.product-card,.featured-item,.lookbook-item').forEach(el => {
+    el.addEventListener('mouseenter', () => { cursor.style.transform = 'translate(-50%,-50%) scale(2)'; cursor.style.background = '#C9A8E8'; });
+    el.addEventListener('mouseleave', () => { cursor.style.transform = 'translate(-50%,-50%) scale(1)'; cursor.style.background = '#9B6FC8'; });
+  });
+ 
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+  });
+ 
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), 100); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(r => io.observe(r));
+ 
+  const products = [
+    { id:1, name:'Onyx Trench', category:'outerwear', tag:'Верхняя одежда', price:'29 900 ₽', badge:'Новинка', desc:'Тренч из смеси шерсти и полиэстера с фиолетовой подкладкой. Пояс съёмный, карманы потайные.', colors:['#1A0F2E','#3D1F6B'], icon:'trench' },
+    { id:2, name:'Velvet Night Dress', category:'dresses', tag:'Платья', price:'16 500 ₽', oldPrice:'22 000 ₽', badge:'Sale', desc:'Бархатное платье-миди, V-образный вырез, объёмные рукава, скрытая молния. Ткань: 70% полиэстер, 30% вискоза.', colors:['#2A1450','#150B25'], icon:'dress' },
+    { id:3, name:'Void Silk Blouse', category:'tops', tag:'Топы', price:'9 900 ₽', desc:'Блуза из искусственного шёлка с V-образным вырезом и рукавами-пузырями. Свободный силуэт.', colors:['#0E0A1C','#1E1030'], icon:'blouse' },
+    { id:4, name:'Eclipse Trousers', category:'pants', tag:'Брюки', price:'14 200 ₽', desc:'Зауженные брюки с высокой посадкой. Стрелки прошиты, карманы боковые. Ткань: шерсть+эластан.', colors:['#111111','#2A1450'], icon:'pants' },
+    { id:5, name:'Aura Leather Jacket', category:'outerwear', tag:'Верхняя одежда', price:'42 000 ₽', badge:'Эксклюзив', desc:'Куртка из натуральной кожи ягнёнка с фиолетовой подкладкой. Асимметричная молния, два кармана на магнитах.', colors:['#0A0A0A','#3D1F6B'], icon:'jacket' },
+    { id:6, name:'Lunar Knit Top', category:'tops', tag:'Топы', price:'7 800 ₽', desc:'Вязаный топ с вырезом-лодочкой и рёбрами по бокам. Облегающий силуэт, длина до талии.', colors:['#200E3A','#4A1E7A'], icon:'knit' },
+    { id:7, name:'Shadow Scarf', category:'accessories', tag:'Аксессуары', price:'4 500 ₽', desc:'Широкий шарф из мягкой шерсти. Можно носить как палантин. 180×80 см.', colors:['#1A0F2E','#6B3FA0'], icon:'scarf' },
+    { id:8, name:'Coven Wide Pants', category:'pants', tag:'Брюки', price:'17 500 ₽', oldPrice:'21 000 ₽', badge:'Sale', desc:'Широкие брюки палаццо с высокой посадкой. Тонкая ткань со стрейчем. Идеальны для повседневного образа.', colors:['#150B25','#0A0A0A'], icon:'wide' },
+  ];
+ 
+  const svgIcons = {
+    trench: `<svg viewBox="0 0 140 200" width="80" style="opacity:0.45" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M40 20 L70 40 L100 20 L120 60 L110 70 L105 190 L35 190 L30 70 L20 60 Z" fill="#3D1F6B" stroke="#6B3FA0" stroke-width="1.5"/><path d="M70 40 L70 190" stroke="rgba(107,63,160,0.4)" stroke-width="1"/><rect x="50" y="55" width="12" height="16" rx="2" fill="rgba(107,63,160,0.5)" stroke="#9B6FC8" stroke-width="1"/><rect x="78" y="55" width="12" height="16" rx="2" fill="rgba(107,63,160,0.5)" stroke="#9B6FC8" stroke-width="1"/></svg>`,
+    dress: `<svg viewBox="0 0 120 220" width="75" style="opacity:0.45" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M40 20 Q60 10 80 20 L100 60 L95 60 L100 210 L20 210 L25 60 L20 60 Z" fill="#4A1E7A" stroke="#9B6FC8" stroke-width="1.5"/><path d="M40 20 Q60 32 80 20" stroke="#C9A8E8" stroke-width="1.5" fill="none"/><line x1="40" y1="90" x2="80" y2="90" stroke="rgba(155,111,200,0.3)" stroke-width="1"/></svg>`,
+    blouse: `<svg viewBox="0 0 140 160" width="85" style="opacity:0.45" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M45 20 Q70 12 95 20 L120 55 L105 60 L100 150 L40 150 L35 60 L20 55 Z" fill="#200E3A" stroke="#6B3FA0" stroke-width="1.5"/><path d="M45 20 Q70 35 95 20" stroke="#9B6FC8" stroke-width="1.5" fill="none"/></svg>`,
+    pants: `<svg viewBox="0 0 120 220" width="70" style="opacity:0.45" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="20" width="80" height="35" rx="2" fill="#2A1450" stroke="#6B3FA0" stroke-width="1.5"/><path d="M20 55 L10 210 L55 210 L60 90 L65 210 L110 210 L100 55 Z" fill="#2A1450" stroke="#6B3FA0" stroke-width="1.5"/></svg>`,
+    jacket: `<svg viewBox="0 0 160 200" width="90" style="opacity:0.45" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M50 20 L80 50 L110 20 L140 70 L125 80 L120 190 L40 190 L35 80 L20 70 Z" fill="#0A0A0A" stroke="#6B3FA0" stroke-width="1.5"/><path d="M80 50 L80 190" stroke="rgba(107,63,160,0.3)" stroke-width="1.5" stroke-dasharray="4,4"/></svg>`,
+    knit: `<svg viewBox="0 0 130 110" width="82" style="opacity:0.45" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M35 20 Q65 10 95 20 L115 50 L100 55 L95 100 L35 100 L30 55 L15 50 Z" fill="#3D1F6B" stroke="#9B6FC8" stroke-width="1.5"/><path d="M35 20 Q65 30 95 20" stroke="#C9A8E8" stroke-width="1.5" fill="none"/></svg>`,
+    scarf: `<svg viewBox="0 0 100 180" width="60" style="opacity:0.45" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M30 20 Q60 15 70 20 L75 80 Q65 90 70 100 L65 170 Q50 180 40 170 L35 100 Q40 90 30 80 Z" fill="#4A1E7A" stroke="#9B6FC8" stroke-width="1.5"/></svg>`,
+    wide: `<svg viewBox="0 0 160 220" width="90" style="opacity:0.45" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="30" y="20" width="100" height="30" rx="2" fill="#2A1450" stroke="#6B3FA0" stroke-width="1.5"/><path d="M30 50 L5 210 L70 210 L80 100 L90 210 L155 210 L130 50 Z" fill="#2A1450" stroke="#6B3FA0" stroke-width="1.5"/></svg>`,
+  };
+ 
+  function renderProducts(filter = 'all') {
+    const grid = document.getElementById('products-grid');
+    const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+    grid.innerHTML = filtered.map(p => `
+      <div class="product-card" onclick="openModal('${p.name}','${p.tag}','${p.price}','${p.desc}')">
+        <div class="product-card-img">
+          ${p.badge ? `<span class="product-badge${p.badge==='Sale'?' sale':''}">${p.badge}</span>` : ''}
+          <div class="product-mock" style="background:linear-gradient(155deg,${p.colors[0]} 0%,${p.colors[1]} 100%);min-height:320px;">
+            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">${svgIcons[p.icon]||''}</div>
+            <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 60% 20%,rgba(107,63,160,0.2) 0%,transparent 60%);"></div>
+          </div>
+          <div class="product-actions">
+            <button class="product-action-btn" onclick="event.stopPropagation();openModal('${p.name}','${p.tag}','${p.price}','${p.desc}')">В корзину</button>
+            <button class="product-action-btn wishlist" onclick="event.stopPropagation()">♡</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand">${p.tag}</p>
+          <h3 class="product-title">${p.name}</h3>
+          <div class="product-pricing">
+            <span class="product-price">${p.price}</span>
+            ${p.oldPrice ? `<span class="product-price-old">${p.oldPrice}</span>` : ''}
+          </div>
+        </div>
+      </div>
+    `).join('');
+  }
+  renderProducts();
+ 
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      renderProducts(this.dataset.filter);
+    });
+  });
+ 
+  const looks = [
+    { num:'01', title:'Entre les Ombres', bg:['#1A0F2E','#4A1E7A'], accent:'#6B3FA0' },
+    { num:'02', title:'Violet Silence', bg:['#0E0A1C','#2A1450'], accent:'#9B6FC8' },
+    { num:'03', title:'Noir Lumière', bg:['#111111','#200E3A'], accent:'#4A1E7A' },
+    { num:'04', title:'Shadow Garden', bg:['#150B25','#3D1F6B'], accent:'#C9A8E8' },
+    { num:'05', title:'Midnight Study', bg:['#0A0A0A','#1A0F2E'], accent:'#6B3FA0' },
+  ];
+  document.querySelector('.lookbook-scroll').innerHTML = looks.map(l => `
+    <div class="lookbook-item">
+      <div class="lookbook-img-wrap">
+        <div class="lookbook-mock" style="background:linear-gradient(160deg,${l.bg[0]} 0%,${l.bg[1]} 100%);height:100%;">
+          <div style="position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 30%,${l.accent}33 0%,transparent 70%);"></div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+            <span style="font-family:'Playfair Display',serif;font-size:120px;font-style:italic;color:${l.accent}20;user-select:none;">${l.num}</span>
+          </div>
+        </div>
+        <div class="lookbook-overlay"></div>
+      </div>
+      <div class="lookbook-caption">
+        <p class="lookbook-num">Look ${l.num}</p>
+        <h3 class="lookbook-title">${l.title}</h3>
+      </div>
+    </div>
+  `).join('');
+ 
+  let cartCount = 0;
+  function openModal(name, tag, price, desc) {
+    document.getElementById('modal-title').textContent = name;
+    document.getElementById('modal-tag').textContent = tag;
+    document.getElementById('modal-price').textContent = price;
+    document.getElementById('modal-desc').textContent = desc;
+    document.getElementById('modal-overlay').classList.add('open');
+  }
+  function closeModal() { document.getElementById('modal-overlay').classList.remove('open'); }
+  function closeModalOutside(e) { if (e.target === document.getElementById('modal-overlay')) closeModal(); }
+  function selectSize(btn) {
+    document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+  function addToCart() {
+    cartCount++;
+    document.getElementById('cart-count').textContent = cartCount;
+    closeModal();
+    showToast();
+  }
+  function showToast() {
+    const t = document.getElementById('toast');
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2800);
+  }
+  function subscribeEmail() {
+    const v = document.getElementById('email-input').value;
+    if (!v.includes('@')) return;
+    document.getElementById('email-input').value = '';
+    const t = document.getElementById('toast');
+    t.textContent = 'Вы подписаны на рассылку ✓';
+    t.classList.add('show');
+    setTimeout(() => { t.classList.remove('show'); t.textContent = 'Добавлено в корзину ✓'; }, 2800);
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>
